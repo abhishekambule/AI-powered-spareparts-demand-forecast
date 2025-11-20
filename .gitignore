@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+outputs/
+*.pyc
+*.pkl
+*.joblib
+.DS_Store
+.env
